@@ -112,6 +112,7 @@ dialog[open]{display:grid;gap:16px}dialog::backdrop{background:#1b223080}
 #temas-regras .selo{width:42px;height:42px;border-radius:12px}#temas-regras .selo svg{width:24px;height:24px}
 
 footer{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding:0 24px 8px;font-size:16px;color:var(--suave);max-width:1760px;margin:auto}
+footer div{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}
 footer a{color:var(--acao);font-weight:700}footer button{border-color:transparent;font-size:16px;min-height:44px;padding:4px 10px;color:var(--suave)}
 
 @media(max-width:1000px){

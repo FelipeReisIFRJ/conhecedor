@@ -15,6 +15,8 @@ const selo = c => `<span class="selo c-${c}" style="${tom(c)}">${ic(c)}</span>`;
 const guardar = (k, v) => { try { v === null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const ler = k => { try { return JSON.parse(sessionStorage.getItem(k)); } catch { return null; } };
 
+// Mude aqui a cada atualização. 1.0 fica para quando o PED validar o conteúdo.
+const VERSAO = "0.9, em teste";
 const AVISO = "É importante saber mais sobre a sua dor. Mas, se você estiver jogando sozinho, não deixe de procurar orientação de um profissional de saúde.";
 let E = null, prof = false, som = true, perto = false, codigo = 0, foco = 0;
 
@@ -234,7 +236,7 @@ function telaFinal() {
     ${frases.length ? `<div><p><b>Frases para conversar mais</b></p><ul class="lista">${frases.map(c => `<li><b>${esc(c.texto)}</b> ${c.resposta ? "Verdadeiro" : "Falso"}. ${esc(c.porque)}</li>`).join("")}</ul></div>` : ""}
     <button class="principal" data-v="nova">Jogar de novo</button><button id="copia">Copiar resumo</button>${!s && !prof ? `<p class="alerta">${AVISO}</p>` : ""}<p class="nota">Leve suas dúvidas ao profissional que acompanha você. Este resumo não é uma avaliação clínica.</p>`);
   $("#copia").onclick = async e => {
-    const t = ["ConheceDOR", ...E.pessoas.map(q => `${s ? q.nome + ": " : "Minha meta: "}${q.meta}`), ...(est.length ? ["", "O que já faço e ajuda:", ...est.map(x => "- " + x)] : []),
+    const t = [`ConheceDOR (versão ${VERSAO})`, ...E.pessoas.map(q => `${s ? q.nome + ": " : "Minha meta: "}${q.meta}`), ...(est.length ? ["", "O que já faço e ajuda:", ...est.map(x => "- " + x)] : []),
       ...(frases.length ? ["", "Frases para conversar:", ...frases.map(c => `- ${c.texto} (${c.resposta ? "verdadeiro" : "falso"}) ${c.porque}`)] : [])].join("\n");
     try { await navigator.clipboard.writeText(t); e.target.textContent = "Resumo copiado"; } catch { e.target.textContent = "Não foi possível copiar"; }
   };
@@ -297,6 +299,7 @@ $("#b-som").onclick = e => { som = !som; e.target.textContent = som ? "Com som" 
 $("#b-regras").onclick = () => $("#dlg-regras").showModal(); $("#fechar-regras").onclick = () => $("#dlg-regras").close();
 $("#b-sair").onclick = () => $("#dlg-sair").showModal(); $("#fica").onclick = () => $("#dlg-sair").close(); $("#recomeca").onclick = () => { $("#dlg-sair").close(); joga(doInicio(E), prof); }; $("#sai").onclick = () => { $("#dlg-sair").close(); sair(); };
 $("#temas-regras").innerHTML = Object.entries(DOMINIOS).map(([c, d]) => `<li>${selo(c)}${d.nome}</li>`).join("");
+$("#versao").textContent = "Versão " + VERSAO;
 $("#figuras").innerHTML = FIGURAS;
 $("#legenda ul").innerHTML = [...Object.entries(DOMINIOS).map(([c, d]) => [c, d.nome]), ["x", "Desafio"], ["escolha", "Escolha seu caminho"]].map(([c, n]) => `<li data-c="${c}">${selo(c)}${n}</li>`).join("");
 // No celular a legenda abre com um toque, para não empurrar a carta; na tela maior fica sempre visível.
