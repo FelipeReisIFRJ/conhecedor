@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>ConheceDOR</title>
+<meta name="description" content="Jogo de tabuleiro digital sobre dor, para jogar sozinho ou em grupo no mesmo aparelho. Cada pessoa escolhe uma meta, joga o dado, anda por 50 casas com ícones, responde a cartas de verdadeiro ou falso, escolhe o que ajuda diante de desafios e conta o que já faz para lidar com a dor. Visual claro, com caminho colorido e escadas de atalho.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Conhece<span>DOR</span></h1>
+  <nav aria-label="Opções">
+    <button id="b-som" aria-pressed="true">Com som</button>
+    <button id="b-regras">Ajuda</button>
+    <button id="b-sair" hidden>Menu</button>
+  </nav>
+</header>
+<main>
+  <div id="base">
+  <section id="palco" aria-label="Tabuleiro">
+    <div id="tab"><img id="pista" src="tabuleiro.svg" alt="Caminho de 50 casas coloridas, do Início até a sua meta, com três escadas de atalho"><div id="figuras" aria-hidden="true"></div><div id="anel" hidden></div><div id="pinos"></div></div>
+    <div id="cubo-area" hidden aria-hidden="true"><div id="cubo"></div></div>
+    <button id="b-zoom" hidden>Ver tudo</button>
+  </section>
+  <details id="legenda" open><summary>O que é cada casa</summary><ul></ul></details>
+  </div>
+  <section id="painel" aria-live="polite"></section>
+</main>
+<footer>
+  <p>Versão Digital do ConheceDOR. Desenvolvido pelo grupo Pesquisa em Dor (<a href="https://www.pesquisaemdor.com.br" target="_blank" rel="noopener">www.pesquisaemdor.com.br</a>)<br>Este projeto só foi possível pelas doações dos Amigos do PED na campanha de crowdfunding.</p>
+  <button id="b-anima">Pausar animações</button>
+</footer>
+<dialog id="dlg-regras" aria-labelledby="regras-t">
+  <h2 id="regras-t">Como jogar</h2>
+  <p>Escolha uma meta, algo importante para você. O caminho termina nela.</p>
+  <ul id="temas-regras"></ul>
+  <ul class="lista">
+    <li><b>Carta:</b> diga se a frase é verdadeira ou falsa. Se acertar, jogue o dado mais uma vez. Cada carta certa vale de 1 a 3 estrelas.</li>
+    <li><b>Placa azul:</b> escolha o tema da carta. Se acertar, suba a escada.</li>
+    <li><b>Montanha:</b> é um desafio. Leia a situação e escolha o que ajudaria ou conte o que você faz. Se a escolha ajudar, você avança 1 casa. Se não, fica onde está.</li>
+    <li><b>5 estrelas:</b> ganhe uma carta bônus. Ela pede que você conte algo ou faça algo por 30 segundos. Ao cumprir a carta, você avança 2 casas.</li>
+  </ul>
+  <p class="alerta">É importante saber mais sobre a sua dor. Mas, se você estiver jogando sozinho, não deixe de procurar orientação de um profissional de saúde.</p>
+  <p class="nota">Para pessoas com dor musculoesquelética crônica. Este jogo é educativo e não substitui a avaliação de um profissional de saúde.</p>
+  <button class="principal" id="fechar-regras">Entendi</button>
+</dialog>
+<dialog id="dlg-sair" aria-labelledby="sair-t">
+  <h2 id="sair-t">O que você quer fazer?</h2>
+  <button class="principal" id="fica">Continuar partida</button>
+  <button id="recomeca">Recomeçar partida<small>Volta ao Início, com as mesmas pessoas e metas.</small></button>
+  <button id="sai">Sair da partida<small>Volta à primeira tela, para mudar pessoas ou metas.</small></button>
+</dialog>
+<script src="dados.js"></script>
+<script src="casas.js"></script>
+<script src="figuras.js"></script>
+<script src="motor.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
