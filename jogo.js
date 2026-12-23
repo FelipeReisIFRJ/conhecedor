@@ -16,7 +16,7 @@ const guardar = (k, v) => { try { v === null ? sessionStorage.removeItem(k) : se
 const ler = k => { try { return JSON.parse(sessionStorage.getItem(k)); } catch { return null; } };
 
 // Mude aqui a cada atualização. 1.0 fica para quando o PED validar o conteúdo.
-const VERSAO = "0.9.1, em teste";
+const VERSAO = "0.9.2, em teste";
 const AVISO = "É importante saber mais sobre a sua dor. Mas, se você estiver jogando sozinho, não deixe de procurar orientação de um profissional de saúde.";
 let E = null, prof = false, som = true, perto = false, codigo = 0, foco = 0;
 

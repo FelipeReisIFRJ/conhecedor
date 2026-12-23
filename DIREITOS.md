@@ -1,15 +1,18 @@
-# Direitos autorais e condições de uso
+# Direitos autorais e licença
 
 © 2019–2026 Juliana Carvalho de Paiva Valentim, Ney Armando Meziat-Filho, Leandro Calazans Nogueira e Felipe J. Jandre Reis.
 
-**Você pode**, gratuitamente e com crédito aos autores:
-- jogar e compartilhar o link do jogo;
-- usar o jogo em aulas, pesquisas, grupos e consultas, inclusive particulares, desde que o acesso ao jogo não seja cobrado.
+O ConheceDOR digital (cartas, textos, arte e código) está sob a licença [Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br). Vale o texto completo, em [LICENSE](LICENSE); o resumo abaixo só ajuda a leitura.
 
-**Peça autorização aos autores para:**
-- vender o jogo ou cobrar pelo acesso a ele;
-- distribuir uma versão modificada ou traduzida, inclusive das cartas e das explicações.
+**Você pode**, gratuitamente:
+- jogar, copiar e compartilhar o jogo sem modificações, com crédito aos autores e link para a licença.
 
-Os demais direitos são reservados. Estas condições são provisórias e podem ser substituídas por uma licença formal.
+**Precisa de autorização dos autores para:**
+- vender o jogo ou usá-lo principalmente para obter ganho financeiro;
+- divulgar uma versão modificada ou traduzida, inclusive das cartas e das explicações.
 
-Ícones (Lucide, ISC) e fonte (Nunito Sans, OFL) seguem as próprias licenças, em `licencas/`.
+**Consultas e aulas:** os autores autorizam o uso do jogo em aulas, pesquisas, grupos e consultas, inclusive particulares, desde que o acesso ao jogo não seja cobrado.
+
+**Como citar:** Valentim JC, Meziat-Filho NA, Nogueira LC, Reis FJ. ConheceDOR: versão digital. Pesquisa em Dor; 2026. Disponível em: https://felipereisifrj.github.io/conhecedor/
+
+**O que não está sob esta licença:** os ícones Lucide (ISC) e a fonte Nunito Sans (OFL), que seguem as próprias licenças, em `licencas/`.
