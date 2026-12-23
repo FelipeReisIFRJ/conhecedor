@@ -33,9 +33,14 @@ Nada é enviado. Nomes, metas e a partida em andamento ficam só na aba do naveg
 - **Equilíbrio:** `node simular.js` joga milhares de partidas e mostra a duração.
 
 ## Situação do conteúdo
-Versão atual: **0.9, em teste** (`VERSAO`, no `jogo.js`; aparece no rodapé e no resumo copiado). A 1.0 fica para quando o conteúdo for validado.
+Versão atual: **0.9.1, em teste** (`VERSAO`, no `jogo.js`; aparece no rodapé e no resumo copiado). A 1.0 fica para quando o conteúdo for validado.
 
 Aguardam validação do PED: os desafios, as cartas bônus, a lista de estratégias, as explicações das cartas e 6 cartas com texto revisado (ANS-03, ATI-12, ATI-25, CIN-07, CIN-18 e CON-01).
+
+## Direitos autorais
+© 2019–2026 Juliana Carvalho de Paiva Valentim, Ney Armando Meziat-Filho, Leandro Calazans Nogueira e Felipe J. Jandre Reis.
+
+Uso gratuito, sem fins comerciais. Veja as condições em [DIREITOS.md](DIREITOS.md).
 
 ## Origem
 Adaptação digital do ConheceDOR (Valentim JC, Meziat-Filho NA, Nogueira LC, Reis FJ. *ConheceDOR: desenvolvimento de um jogo de tabuleiro para educação moderna em dor para pessoas com dor musculoesquelética*. BrJP. 2019;2(2):166-75. [doi:10.5935/2595-0118.20190030](https://doi.org/10.5935/2595-0118.20190030)), com as cartas do DolorÔmetro. Em relação ao jogo publicado, mudaram a arte, os atalhos, a posição de algumas casas, os nomes dos temas e as punições, que deixaram de existir.
